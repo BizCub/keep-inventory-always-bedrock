@@ -1,2 +1,2 @@
-pack.name=Keep Inventory Always ${version}
+pack.name=Keep Inventory Always
 pack.description=После смерти игроки сохраняют инвентарь и опыт.
