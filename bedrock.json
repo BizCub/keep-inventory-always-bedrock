@@ -1,0 +1,23 @@
+{
+  "version": "0.1",
+  "minEngineVersion": "1.26.70",
+  "authors": [
+    "BizCub"
+  ],
+  "githubRepository": "BizCub/keep-inventory-always-bedrock",
+  "curseforgeProjectId": null,
+  "dependencies": {
+    "@minecraft/server": "2.1.0"
+  },
+  "behavior": {
+    "uuid": "d20588f8-1ca7-4781-a822-4a90be3672fa",
+    "modules": [
+      {
+        "type": "script",
+        "language": "javascript",
+        "uuid": "a92f16ee-dc29-4e4e-9289-e95c6c74a02f",
+        "entry": "scripts/main.js"
+      }
+    ]
+  }
+}
